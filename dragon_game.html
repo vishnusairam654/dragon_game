@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Repeller - Enhanced Edition</title>
+  <link rel="stylesheet" href="dragon_game.css">
+</head>
+
+<body>
+  <div id="game">
+    <h1>⚔️ DRAGON REPELLER ⚔️</h1>
+
+    <div id="stats">
+      <div class="stat-card xp">
+        <div class="stat-label">Experience</div>
+        <div class="stat-value" id="xpText">0</div>
+      </div>
+      <div class="stat-card health">
+        <div class="stat-label">Health</div>
+        <div class="stat-value" id="healthText">100</div>
+      </div>
+      <div class="stat-card gold">
+        <div class="stat-label">Gold</div>
+        <div class="stat-value" id="goldText">50</div>
+      </div>
+    </div>
+
+    <div id="monsterStats">
+      <h2>⚔️ ENEMY ENCOUNTER ⚔️</h2>
+      <div class="monster-info">
+        <span>Monster: <strong id="monsterName"></strong></span>
+        <span>Health: <strong id="monsterHealth"></strong></span>
+      </div>
+    </div>
+
+    <div id="text">
+      Welcome to Dragon Repeller! A fearsome dragon terrorizes the land, preventing people from leaving the town. You
+      are the chosen hero who must defeat this ancient beast. You stand in the town square, ready to begin your quest.
+      Where will your adventure take you?
+    </div>
+
+    <div id="controls">
+      <button id="button1">Go to Store</button>
+      <button id="button2">Go to Cave</button>
+      <button id="button3" class="special-btn">Fight Dragon</button>
+    </div>
+
+    <div class="inventory">
+      <h3>🎒 Inventory</h3>
+      <div class="inventory-items" id="inventoryDisplay">
+        <div class="item">Stick</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="dragon_game.js"></script>
+</body>
+
+</html>
